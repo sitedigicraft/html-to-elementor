@@ -5,6 +5,8 @@ Turn an HTML design, a landing page or a Claude-made mockup into a **real WordPr
 ![The HTML design on the left, the Elementor page on the right](media/design-vs-elementor.jpg)
 *Left: the HTML design. Right: the Elementor page this skill made from it.*
 
+**Step-by-step guide:** [How to convert HTML to Elementor and keep it editable](https://sitedigicraft.com/blog/convert-html-to-elementor)
+
 ## Install
 
 In Claude Code:
