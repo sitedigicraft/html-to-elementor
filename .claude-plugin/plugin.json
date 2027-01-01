@@ -1,0 +1,11 @@
+{
+  "name": "html-to-elementor",
+  "displayName": "HTML to Elementor",
+  "version": "1.0.0",
+  "description": "Convert an HTML design or Claude mockup into an editable WordPress Elementor page with native widgets, then measure the match on desktop, tablet and phone.",
+  "author": { "name": "SiteDigiCraft", "url": "https://sitedigicraft.com" },
+  "homepage": "https://github.com/sitedigicraft/html-to-elementor",
+  "repository": "https://github.com/sitedigicraft/html-to-elementor",
+  "license": "MIT",
+  "keywords": ["elementor", "wordpress", "html-to-elementor", "html-to-wordpress", "elementor-template", "page-builder", "claude-skill", "web-design"]
+}

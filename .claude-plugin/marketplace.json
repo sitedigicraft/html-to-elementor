@@ -1,0 +1,5 @@
+{
+  "name": "sitedigicraft-html-to-elementor",
+  "owner": { "name": "SiteDigiCraft", "url": "https://sitedigicraft.com" },
+  "plugins": [{ "name": "html-to-elementor", "source": "./", "description": "Convert HTML designs into editable Elementor pages and measure the match." }]
+}
